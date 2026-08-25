@@ -1,0 +1,8 @@
+streamlit
+torch
+open_clip_torch
+transformers
+huggingface_hub
+pandas
+pillow
+numpy

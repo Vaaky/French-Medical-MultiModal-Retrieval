@@ -1,0 +1,10 @@
+*.pt
+*.csv
+*.zip
+gallery_images/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/secrets.toml
+.DS_Store
