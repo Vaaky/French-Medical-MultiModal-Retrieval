@@ -135,8 +135,6 @@ def load_distilled():
 def load_all_models():
     return {
         "biomedclip": load_biomedclip(),
-        "frenchclip": load_frenchclip(),
-        "distilled": load_distilled(),
     }
 
 
