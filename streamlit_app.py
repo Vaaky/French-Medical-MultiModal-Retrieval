@@ -21,9 +21,14 @@ CAMEMBERT_NAME = "almanach/camembert-bio-base"
 
 MODEL_REPOS = {
     "biomedclip": (f"{USERNAME}/pfe-biomedclip", "best_recall_biomedclip.pt"),
+}
+
+'''MODEL_REPOS = {
+    "biomedclip": (f"{USERNAME}/pfe-biomedclip", "best_recall_biomedclip.pt"),
     "frenchclip":  (f"{USERNAME}/pfe-frenchclip",  "best_recall3.pt"),
     "distilled":   (f"{USERNAME}/pfe-distilled",   "best_new_distilled_v3.pt"),
-}
+}'''
+
 DISTILLED_BERT_REPO      = f"{USERNAME}/pfe-distilled-bert"
 DISTILLED_TOKENIZER_REPO = f"{USERNAME}/pfe-distilled-tokenizer"
 GALLERY_REPO = f"{USERNAME}/pfe-gallery-1k"  # private dataset repo
